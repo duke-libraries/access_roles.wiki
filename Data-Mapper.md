@@ -1,7 +1,7 @@
-RDFRole
+RDFRoleMapper
 
     ActiveTriples::Resource <-> Role
 
-RDFRoleSet
+RDFRoleSetMapper
     
     AT::Term (AT::Relation) of RDFRole <-> RoleSet
