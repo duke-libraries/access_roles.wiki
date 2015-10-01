@@ -1,7 +1,7 @@
-Role is a PORO
+RDFRole
 
-RoleSet is a `Set<Role>`
+    ActiveTriples::Resource <-> Role
 
-RDFRole < ActiveTriples::Resource
-
-RDFRoleMapper - wraps AT::Term (AT::Relation) <-> RoleSet
+RDFRoleSet
+    
+    AT::Term (AT::Relation) of RDFRole <-> RoleSet
