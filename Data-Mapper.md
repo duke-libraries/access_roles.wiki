@@ -1,6 +1,6 @@
 Role is a PORO
 
-RoleSet is a Set<Role>
+RoleSet is a `Set<Role>`
 
 RDFRole < ActiveTriples::Resource
 
